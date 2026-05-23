@@ -1,0 +1,48 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding: 20px;
+}
+
+.counter {
+  font-size: 14px;
+  color: #888;
+}
+
+.hint {
+  font-size: 12px;
+  color: #aaa;
+}
+
+.nav {
+  display: flex;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.nav button {
+  background: #e5e7eb;
+  color: #333;
+  min-width: 90px;
+}
+
+.nav button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.exit {
+  background: #4f46e5 !important;
+  color: #fff !important;
+}
+
+.empty {
+  text-align: center;
+  margin-top: 60px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: center;
+}
